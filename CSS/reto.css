@@ -1,0 +1,13 @@
+.contenedor{
+    margin: auto;
+    max-width: 1024px;
+    border: 1px solid black;
+}
+.mision-vision{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+header{
+    height: 20px;
+    background-color: green;
+}
